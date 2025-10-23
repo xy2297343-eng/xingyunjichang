@@ -1,30 +1,3 @@
-# -
-星云机场官网
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>星云机场官网 - 高速节点订阅推荐 | 不限时套餐・全球加速</title>
-<meta name="description" content="星云机场官网提供全球高速中转节点，支持Clash、Shadowrocket、sing-box等客户端，套餐低至10元起，不限时套餐灵活选择，适合游戏、影视与办公使用。">
-<meta name="keywords" content="星云机场, 星云机场官网, 机场节点, 星云机场价格, 星云机场不限时套餐, 星云机场订阅地址">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://xx1050.top/">
-<style>
-body {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#222;line-height:1.7;margin:0;padding:0;}
-.container {max-width:900px;margin:auto;padding:20px;}
-h1,h2,h3 {color:#222;margin-top:32px;}
-a {color:#0070f3;text-decoration:none;}
-a:hover {text-decoration:underline;}
-table {width:100%;border-collapse:collapse;margin:20px 0;}
-th,td {border:1px solid #ddd;padding:10px;text-align:center;}
-th {background:#f5f5f5;}
-.highlight {color:#0070f3;font-weight:bold;}
-</style>
-</head>
-<body>
-<div class="container">
-
 <h1>星云机场官网地址</h1>
 <p>🌐 最新访问入口：<a href="https://xx1050.top" rel="nofollow">https://xx1050.top</a></p>
 <p>星云机场是一家高质量中转线路提供商，致力于为用户提供稳定、高速、安全的国际互联网连接服务。</p>
